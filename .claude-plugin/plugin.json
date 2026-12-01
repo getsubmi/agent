@@ -1,8 +1,8 @@
 {
   "name": "submi",
   "displayName": "Submi",
-  "description": "A post-launch checklist for web products, with Submi's directory tools: find directories to list a product on, check where a site is already listed, and, after signing in, set up a Submi directory campaign. The agent can never pay.",
-  "version": "1.0.1",
+  "description": "Launch help for web products: a post-launch checklist for SEO, backlinks and a Product Hunt launch; find SaaS, startup and AI tool directories; check where a site is listed; and, after signing in, set up a Submi directory submission campaign. The agent can never pay.",
+  "version": "1.0.2",
   "author": {
     "name": "Submi",
     "url": "https://submi.io"
@@ -12,9 +12,17 @@
   "license": "MIT",
   "keywords": [
     "launch",
-    "directories",
-    "backlinks",
+    "post-launch",
+    "marketing",
     "seo",
+    "backlinks",
+    "directories",
+    "directory-submission",
+    "product-hunt",
+    "startup",
+    "saas",
+    "ai-tools",
+    "listings",
     "mcp"
   ],
   "mcpServers": {
