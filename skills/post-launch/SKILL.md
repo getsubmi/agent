@@ -1,6 +1,6 @@
 ---
 name: post-launch
-description: What to do after a web product goes live. Use when the user has just deployed or launched a site or app and asks what to do next, how to get first users, backlinks or SEO for a new site, where to list or submit the product, about startup, SaaS or AI tool directories, a Product Hunt launch, or a post-launch or marketing checklist.
+description: Submit a product to SaaS, startup, launch and AI tool directories, and what to do after a web product goes live. Use when the user asks to submit or list their product on directories, about startup, SaaS or AI tool directories, directory submission, backlinks or SEO for a new site, a Product Hunt launch, what to do after deploying or launching, how to get first users, or a post-launch or marketing checklist.
 ---
 
 # Post-launch

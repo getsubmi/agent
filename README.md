@@ -1,15 +1,14 @@
-# Submi for coding agents
+# Submi: the directory submission MCP server
 
-You shipped it with Claude Code, Codex or Cursor. This plugin gives the same agent what it needs
-to help launch it: a post-launch checklist, tools to find directories to list your product on and
-check where your site is already listed, and, if you choose to sign in to Submi, tools to set up a
-done-for-you directory campaign from your code.
+Submit your product to SaaS, startup, launch and AI tool directories from Claude Code, Codex or Cursor. Your agent
+finds the directories, checks where your site is already listed, and, if you sign in to Submi, writes your product
+profile from your code and has Submi submit it and verify every live listing.
 
-The checklist and directory tools are free and need no account.
+Finding directories and checking your listings need no account.
 
 ## Install
 
-**Claude Code plugin** (the post-launch skill and the MCP server together)
+**Claude Code plugin** (the MCP server and the skill together)
 
     /plugin marketplace add getsubmi/agent
     /plugin install submi@submi
@@ -36,7 +35,7 @@ machine, and is not part of the installed plugin's behaviour.
 
 ## Tools
 
-Free, no account, read-only:
+No account, read-only:
 
 | Tool | What it returns |
 |---|---|

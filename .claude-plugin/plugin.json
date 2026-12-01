@@ -1,8 +1,8 @@
 {
   "name": "submi",
   "displayName": "Submi",
-  "description": "Launch help for web products: a post-launch checklist for SEO, backlinks and a Product Hunt launch; find SaaS, startup and AI tool directories; check where a site is listed; and, after signing in, set up a Submi directory submission campaign. The agent can never pay.",
-  "version": "1.0.2",
+  "description": "Directory submission MCP server for Claude Code: find SaaS, startup and AI tool directories, check where your site is listed, and have Submi submit your product and verify every live listing. The agent can never pay.",
+  "version": "1.1.0",
   "author": {
     "name": "Submi",
     "url": "https://submi.io"
@@ -11,18 +11,16 @@
   "repository": "https://github.com/getsubmi/agent",
   "license": "MIT",
   "keywords": [
-    "launch",
-    "post-launch",
-    "marketing",
-    "seo",
+    "directory submission",
+    "directory-submission-mcp",
+    "submit to directories",
     "backlinks",
-    "directories",
-    "directory-submission",
-    "product-hunt",
-    "startup",
-    "saas",
-    "ai-tools",
-    "listings",
+    "seo",
+    "saas directories",
+    "ai tool directories",
+    "startup directories",
+    "launch",
+    "marketing",
     "mcp"
   ],
   "mcpServers": {

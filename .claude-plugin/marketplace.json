@@ -5,13 +5,13 @@
     "url": "https://submi.io"
   },
   "metadata": {
-    "description": "Submi's plugin for launching a web product: a post-launch checklist, directory tools, and Submi's done-for-you directory campaign."
+    "description": "Submi's directory submission MCP server and skill for Claude Code."
   },
   "plugins": [
     {
       "name": "submi",
       "source": "./",
-      "description": "A post-launch checklist for web products, with Submi's directory tools. Free tools need no account; signed-in tools set up a Submi campaign. The agent can never pay.",
+      "description": "Directory submission MCP server for Claude Code: find SaaS, startup and AI tool directories, check where your site is listed, and have Submi submit your product and verify every live listing. The agent can never pay.",
       "homepage": "https://submi.io/agents"
     }
   ]
