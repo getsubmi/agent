@@ -2,9 +2,17 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.getsubmi/submi",
   "title": "Submi",
-  "description": "Post-launch checklist and directory tools: find SaaS, startup and AI directories, and check where a site is listed.",
+  "description": "Post-launch checklist for web products; find SaaS and AI directories; check where a site is listed.",
   "version": "1.0.0",
   "websiteUrl": "https://submi.io/agents",
-  "repository": { "url": "https://github.com/getsubmi/agent", "source": "github" },
-  "remotes": [{ "type": "streamable-http", "url": "https://app.submi.io/mcp" }]
+  "repository": {
+    "url": "https://github.com/getsubmi/agent",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.submi.io/mcp"
+    }
+  ]
 }
