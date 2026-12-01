@@ -1,0 +1,36 @@
+# Publishes server.json to the official MCP Registry as io.github.getsubmi/submi.
+# Run by hand (Actions → Publish to MCP Registry → Run workflow) after changing server.json.
+# Authenticates with GitHub's OIDC token: no stored secret is used or needed.
+name: Publish to MCP Registry
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download mcp-publisher (pinned, checksum-verified)
+        env:
+          VERSION: "1.8.21"
+        run: |
+          base="https://github.com/modelcontextprotocol/registry/releases/download/v${VERSION}"
+          curl -fsSLO "${base}/mcp-publisher_linux_amd64.tar.gz"
+          curl -fsSLO "${base}/registry_${VERSION}_checksums.txt"
+          grep " mcp-publisher_linux_amd64.tar.gz$" "registry_${VERSION}_checksums.txt" | sha256sum -c -
+          tar -xzf mcp-publisher_linux_amd64.tar.gz mcp-publisher
+
+      - name: Validate
+        run: ./mcp-publisher validate
+
+      - name: Log in with GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish
+        run: ./mcp-publisher publish
