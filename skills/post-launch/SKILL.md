@@ -75,6 +75,14 @@ There are two ways to get listed. Tell the user both:
   quote them from memory. A person pays on Submi's checkout page; you cannot pay for the user
   and should not try.
 
+If the user chooses Submi, the server's account tools can set it up from the codebase. They need
+the user to sign in to Submi once in the browser; the first account tool call starts that sign-in.
+In order: `submi_save_profile` (the profile above; show it to the user first),
+`submi_checkout_link` (give the user the link; they pay there), `submi_order_status` (wait for
+paid), `submi_badge` (add the snippet to the site footer, deploy), `submi_check_badge`,
+`submi_start_campaign`, and later `submi_campaign_status`. Starting the campaign locks the profile,
+so confirm with the user before calling it.
+
 Do not submit forms on directory sites yourself unless the user asks you to and is present for
 any account creation, terms acceptance or CAPTCHA.
 

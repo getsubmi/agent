@@ -1,7 +1,8 @@
 {
   "name": "submi",
-  "description": "A post-launch checklist for web products, with Submi's directory tools: find directories to list a product on and check where a site is already listed. Read-only, no account.",
-  "version": "1.0.0",
+  "displayName": "Submi",
+  "description": "A post-launch checklist for web products, with Submi's directory tools: find directories to list a product on, check where a site is already listed, and, after signing in, set up a Submi directory campaign. The agent can never pay.",
+  "version": "1.0.1",
   "author": {
     "name": "Submi",
     "url": "https://submi.io"

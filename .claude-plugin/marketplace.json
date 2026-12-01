@@ -1,12 +1,17 @@
 {
   "name": "submi",
-  "owner": { "name": "Submi", "url": "https://submi.io" },
-  "metadata": { "description": "Submi's plugin for launching a web product: a post-launch checklist and directory tools." },
+  "owner": {
+    "name": "Submi",
+    "url": "https://submi.io"
+  },
+  "metadata": {
+    "description": "Submi's plugin for launching a web product: a post-launch checklist, directory tools, and Submi's done-for-you directory campaign."
+  },
   "plugins": [
     {
       "name": "submi",
       "source": "./",
-      "description": "A post-launch checklist for web products, with Submi's directory tools. Read-only, no account.",
+      "description": "A post-launch checklist for web products, with Submi's directory tools. Free tools need no account; signed-in tools set up a Submi campaign. The agent can never pay.",
       "homepage": "https://submi.io/agents"
     }
   ]
