@@ -1,0 +1,13 @@
+{
+  "name": "submi",
+  "owner": { "name": "Submi", "url": "https://submi.io" },
+  "metadata": { "description": "Submi's plugin for launching a web product: a post-launch checklist and directory tools." },
+  "plugins": [
+    {
+      "name": "submi",
+      "source": "./",
+      "description": "A post-launch checklist for web products, with Submi's directory tools. Read-only, no account.",
+      "homepage": "https://submi.io/agents"
+    }
+  ]
+}

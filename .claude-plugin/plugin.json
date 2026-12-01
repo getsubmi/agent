@@ -1,0 +1,26 @@
+{
+  "name": "submi",
+  "description": "A post-launch checklist for web products, with Submi's directory tools: find directories to list a product on and check where a site is already listed. Read-only, no account.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Submi",
+    "url": "https://submi.io"
+  },
+  "homepage": "https://submi.io/agents",
+  "repository": "https://github.com/getsubmi/agent",
+  "license": "MIT",
+  "keywords": [
+    "launch",
+    "directories",
+    "backlinks",
+    "seo",
+    "mcp"
+  ],
+  "mcpServers": {
+    "submi": {
+      "type": "http",
+      "url": "https://app.submi.io/mcp"
+    }
+  },
+  "privacyPolicyUrl": "https://submi.io/privacy"
+}
