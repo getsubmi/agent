@@ -1,0 +1,11 @@
+{
+  "name": "submi",
+  "version": "1.1.0",
+  "description": "Directory submission MCP: list your product on SaaS, startup and AI directories from your agent",
+  "mcpServers": {
+    "submi": {
+      "url": "https://app.submi.io/mcp",
+      "type": "http"
+    }
+  }
+}
